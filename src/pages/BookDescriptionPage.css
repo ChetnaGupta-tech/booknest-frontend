@@ -1,0 +1,51 @@
+.book-desc-page {
+  padding: 20px;
+}
+
+.book-desc-card {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  border: 1px solid #ccc;
+  padding: 15px;
+  border-radius: 8px;
+  background: #fff;
+}
+
+.book-desc-card img {
+  width: 200px;
+  height: 300px;
+  object-fit: cover;
+  border-radius: 6px;
+}
+
+.book-desc-info {
+  flex: 1;
+}
+
+.book-desc-info h2 {
+  margin-top: 0;
+}
+
+.book-full-desc {
+  margin: 15px 0;
+}
+
+.add-cart-btn {
+  padding: 10px 20px;
+  border: none;
+  background: #ff5e62;
+  color: #fff;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.add-cart-btn:hover {
+  background: #ff3b3b;
+}
+
+.auth-message {
+  color: green;
+  margin-bottom: 10px;
+}
